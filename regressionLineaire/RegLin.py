@@ -46,7 +46,7 @@ plt.xlim(xmin, xmax)
 plt.ylim(ymin, ymax)
 
 # tracé des mesures
-plt.errorbar(X,Y,uX,uY,'.',label="mesures")
+plt.errorbar(X,Y,uY,uX,'.',label="mesures")
 
 # tracé de la régression linéaire
 Xreg = [xmin,xmax]
